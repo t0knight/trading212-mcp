@@ -1,0 +1,13 @@
+node_modules/
+dist/
+
+# Secrets — never commit
+.env
+.env.*
+
+# Local Claude Code config
+.claude/
+
+# OS / editor cruft
+.DS_Store
+*.log
